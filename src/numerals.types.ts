@@ -102,7 +102,7 @@ export interface NumeralsSettings {
 
 
 export const DEFAULT_SETTINGS: NumeralsSettings = {
-	unsureDefaultDistribution: 'normal',
+	unsureDefaultDistribution: 'uniform',
 	unsureConfidenceLevel: 95,
 	resultSeparator: 					" → ",
 	layoutStyle:						NumeralsLayout.TwoPanes,
