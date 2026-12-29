@@ -1,16 +1,16 @@
 import type { MathNode } from 'mathjs';
-import { NormalDistribution, UniformDistribution } from '../distribution';
-import { MathRandomSource } from '../random';
+import { NormalDistribution, UniformDistribution } from './distribution';
+import { MathRandomSource } from './random';
 import { CalculationOptions, type CalculationContext,
 	type DistributionSampler,
 	type MonteCarloOptions,
 	type RandomSource,
-} from '../types';
+} from './types';
 import type {
 	UnsureExpressionNode,
 	UnsureParameters,
 	UnsureRangeNode,
-} from '../parser';
+} from './parser';
 
 const DEFAULT_ITERATIONS = 100_000;
 const INVALID_THRESHOLD = 0.5;

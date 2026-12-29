@@ -1,9 +1,9 @@
 import { evaluate, type MathNode } from 'mathjs';
-import { calculateMonteCarlo } from '../../../../src/unsure/calculation/monteCarlo';
-import { SeededRandom } from '../../../../src/unsure/random';
-import { CalculationOptions } from '../../../../src/unsure/types';
-import { parseUnsureExpression } from '../../../../src/unsure/parser';
-import type { CalculationContext, RandomSource } from '../../../../src/unsure/types';
+import { calculateMonteCarlo } from '../../src/unsure/monteCarlo';
+import { SeededRandom } from '../../src/unsure/random';
+import { CalculationOptions } from '../../src/unsure/types';
+import { parseUnsureExpression } from '../../src/unsure/parser';
+import type { CalculationContext, RandomSource } from '../../src/unsure/types';
 
 function repeatingRandom(values: number[]): RandomSource {
 	let index = 0;

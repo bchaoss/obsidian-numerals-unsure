@@ -1,17 +1,17 @@
-import { NumeralsScope, DEFAULT_SETTINGS } from '../../../src/numerals.types';
+import { NumeralsScope, DEFAULT_SETTINGS } from '../../src/numerals.types';
 import {
 	clearParserExtensions,
-} from '../../../src/processing/parserExtensions';
-import { registerUnsureParser } from '../../../src/unsure/parser';
+} from '../../src/processing/parserExtensions';
+import { registerUnsureParser } from '../../src/unsure/parser';
 import {
 	registerUnsureEvaluator,
 	formatNumeralsResult,
 	shouldContinueAfterUnsureError,
 	formatUnsureCalculationResult,
-} from '../../../src/processing/unsure-adapter';
-import { evaluateMathFromSourceStrings } from '../../../src/processing/evaluator';
-import { createResultFormatter } from '../../../src/formatting';
-import { createNumberFormatProfile } from '../../../src/formatting/numberFormat';
+} from '../../src/processing/unsure-adapter';
+import { evaluateMathFromSourceStrings } from '../../src/processing/evaluator';
+import { createResultFormatter } from '../../src/formatting';
+import { createNumberFormatProfile } from '../../src/formatting/numberFormat';
 
 function evaluateUnsureExpression(
 	source: string,

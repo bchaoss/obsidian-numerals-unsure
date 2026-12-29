@@ -1,4 +1,4 @@
-import { NormalDistribution } from '../../../../src/unsure/distribution/normal';
+import { NormalDistribution } from '../../../src/unsure/distribution/normal';
 
 describe('NormalDistribution', () => {
 	test('uses the original 95% bounds semantics', () => {

@@ -4,7 +4,7 @@ import {
 	NormalDistribution,
 	SeededRandom,
 	UniformDistribution,
-} from '../../../../src/unsure';
+} from '../../../src/unsure';
 
 describe('public distribution API', () => {
 	test('exports both distribution samplers', () => {
