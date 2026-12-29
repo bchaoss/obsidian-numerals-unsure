@@ -53,12 +53,11 @@ function createRangeSampler(
 		throw new RangeError('The lower bound must not exceed the upper bound.');
 	}
 	const parameters = { ...inherited, ...node.parameters };
-	if (parameters.normalConfidenceShorthand && (parameters.distribution ?? options.distribution) === 'uniform') {
-		throw new SyntaxError('@90 only works with Normal distribution.');
-	}
 	if (node.lower === node.upper) return null;
 
-	const distribution = parameters.distribution ?? options.distribution;
+	const distribution = parameters.normalConfidenceShorthand
+		? 'normal'
+		: parameters.distribution ?? options.distribution;
 	const confidenceLevel = parameters.confidenceLevel ?? options.confidenceLevel;
 	return distribution === 'uniform'
 		? new UniformDistribution(node.lower, node.upper, random)
