@@ -109,11 +109,11 @@ describe('Unsure integration adapter', () => {
 	});
 
 
-	test('rejects the Normal confidence shorthand with a Uniform default', () => {
+	test('uses Normal distribution for confidence shorthand with a Uniform default', () => {
 		const scope = new NumeralsScope();
 		const settings = { ...DEFAULT_SETTINGS, unsureDefaultDistribution: 'uniform' as const };
-		expect(() => evaluateUnsureExpression('3~6 @90', scope, settings))
-			.toThrow('@90 only works with Normal distribution.');
+		const result = evaluateUnsureExpression('3~6 @90', scope, settings);
+		expect(result).toMatchObject({ kind: 'unsure-interval' });
 	});
 
 	test('allows an explicit Normal modifier with a Uniform default', () => {
