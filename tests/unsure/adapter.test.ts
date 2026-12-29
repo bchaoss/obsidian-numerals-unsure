@@ -125,7 +125,8 @@ describe('Unsure integration adapter', () => {
 
 	test('accepts the Normal confidence shorthand with a Normal default', () => {
 		const scope = new NumeralsScope();
-		const result = evaluateUnsureExpression('3~6 @90', scope, DEFAULT_SETTINGS);
+		const settings = { ...DEFAULT_SETTINGS, unsureDefaultDistribution: 'normal' as const };
+		const result = evaluateUnsureExpression('3~6 @90', scope, settings);
 		expect(result).toMatchObject({ kind: 'unsure-interval' });
 	});
 
