@@ -1,4 +1,4 @@
-import { UniformDistribution } from '../../../../src/unsure/distribution/uniform';
+import { UniformDistribution } from '../../../src/unsure/distribution/uniform';
 
 describe('UniformDistribution', () => {
 	test('maps random values into the configured interval', () => {

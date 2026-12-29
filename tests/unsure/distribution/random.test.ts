@@ -1,4 +1,4 @@
-import { MathRandomSource, nextRandom, SeededRandom } from '../../../../src/unsure/random';
+import { MathRandomSource, nextRandom, SeededRandom } from '../../../src/unsure/random';
 
 describe('random sources', () => {
 	test('seeded random sources produce reproducible sequences', () => {
